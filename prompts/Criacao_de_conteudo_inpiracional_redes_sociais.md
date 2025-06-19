@@ -4,6 +4,7 @@
 v1 (10-02-2025) - Criação inicial do prompt
 v1.1 (15-02-2025) - Inclusão de público-alvo e sugestões de plataforma
 v2 (20-02-2025) - Adição de estrutura de formatação do post e exemplo prático
+v3 (19-06-2025) - Apenas um teste para entender como funcionam as versões do git
 
 ## Objetivo
 Este template foi desenvolvido para padronizar a criação de prompts para conteúdos inspiracionais em redes sociais, garantindo consistência e clareza no desenvolvimento de publicações motivacionais.
